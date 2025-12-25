@@ -164,3 +164,18 @@ WHERE LOWER(title) = "billions";
 
 -- The Last Check
 SELECT * FROM shows ORDER BY title;
+
+
+-- Question:
+-- Why do you think it’s necessary
+-- to “clean” data when you can use the SQL LIKE statement?
+
+
+-- Answer:
+-- Although SQL’s LIKE statement can help match inconsistent data,
+-- relying on it everywhere makes queries more complex, slower,
+-- and harder to maintain.
+-- Cleaning the data ensures consistency, so queries can be simpler,
+-- more reliable, and less error-prone.
+-- Clean data shifts the effort from
+-- repeatedly fixing problems in queries to having a stable and predictable dataset.
